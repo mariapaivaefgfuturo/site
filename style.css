@@ -1,0 +1,177 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eeeeee;
+  color: #222222;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333333;
+  font-family: Georgia, serif;
+}
+
+/* Menu */
+.menu {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.menu a {
+  display: inline-block;
+  padding: 10px 15px;
+  margin: 4px;
+  color: #222;
+  text-decoration: none;
+  border: 2px solid #222;
+  border-radius: 5px;
+  background: white;
+}
+
+.menu a:hover {
+  background: #c6d9eb;
+}
+
+/* Planta */
+.planta {
+  position: relative;
+  width: 100%;
+  max-width: 1222px;
+  margin: auto;
+}
+
+.planta img {
+  width: 100%;
+  display: block;
+}
+
+/* Cômodos clicáveis */
+.comodo {
+  position: absolute;
+  border: 3px solid #222;
+  transition: 0.3s;
+}
+
+/* Recepção - rosa */
+.recepcao {
+  left: 0%;
+  top: 0%;
+  width: 30.52%;
+  height: 59.61%;
+  background: rgba(234, 217, 225, 0.10);
+}
+
+.recepcao:hover {
+  background: rgba(234, 190, 211, 0.65);
+}
+
+/* Escritório - azul */
+.escritorio {
+  left: 30.52%;
+  top: 0%;
+  width: 68.8%;
+  height: 59.61%;
+  background: rgba(198, 217, 235, 0.10);
+}
+
+.escritorio:hover {
+  background: rgba(130, 180, 220, 0.55);
+}
+
+/* Sala de reuniões - verde */
+.reunioes {
+  left: 0%;
+  top: 59.61%;
+  width: 47.46%;
+  height: 39.17%;
+  background: rgba(220, 238, 229, 0.10);
+}
+
+.reunioes:hover {
+  background: rgba(155, 205, 180, 0.60);
+}
+
+/* Copa - bege */
+.copa {
+  left: 47.46%;
+  top: 59.61%;
+  width: 30.44%;
+  height: 40.39%;
+  background: rgba(243, 239, 217, 0.10);
+}
+
+.copa:hover {
+  background: rgba(225, 210, 155, 0.60);
+}
+
+/* Banheiro - lilás */
+.banheiro {
+  left: 77.5%;
+  top: 59.61%;
+  width: 21.6%;
+  height: 40.39%;
+  background: rgba(203, 191, 224, 0.10);
+}
+
+.banheiro:hover {
+  background: rgba(175, 150, 210, 0.60);
+}
+
+/* Informações */
+.info {
+  display: none;
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 25px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+
+.info:target {
+  display: block;
+}
+
+.info ul {
+  margin-left: 25px;
+}
+
+.info a {
+  color: #333;
+  font-weight: bold;
+}
+
+#recepcao {
+  background: #ead9e1;
+}
+
+#escritorio {
+  background: #c6d9eb;
+}
+
+#reunioes {
+  background: #dceee5;
+}
+
+#copa {
+  background: #f3efd9;
+}
+
+#banheiro {
+  background: #cbbfe0;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px;
+  background: #dddddd;
+}
